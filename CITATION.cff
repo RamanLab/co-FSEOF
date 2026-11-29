@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "co-FSEOF"
+type: software
+abstract: "Find the genetic interventions that boost production of two or more chemicals at once, making microbial bioprocesses more economical."
+authors:
+  - given-names: "Lavanya"
+    family-names: "Raajaraam"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/co-FSEOF"
+url: "https://ramanlab.github.io/software/co-fseof/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "A computational framework to identify metabolic engineering strategies for the co-production of metabolites"
+  authors:
+    - given-names: "Lavanya"
+      family-names: "Raajaraam"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "Frontiers in Bioengineering and Biotechnology"
+  year: 2022
+  volume: "9"
+  start: "779405"
+  doi: "10.3389/fbioe.2021.779405"
+
